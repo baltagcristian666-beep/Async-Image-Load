@@ -47,7 +47,7 @@ Challenge:
     
     // const results = await Promise.all([getImagePromise(imageUrlsArr[0]), getImagePromise(imageUrlsArr[1]), getImagePromise(imageUrlsArr[2])])
     console.log("All images loaded successfully!")
-    uploadContainer.style.visibility = "hidden"
+    uploadContainer.style.display = 'none'
     imgContainer.append(...results)
     // results.forEach(e=>{
     //     imgContainer.append(e)
